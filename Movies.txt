@@ -1,0 +1,60 @@
+Title: Inception
+Genre: Sci-Fi
+Director Name: Christopher Nolan
+Studio: Warner Bros
+Year: 2010
+
+Title: Spirited Away
+Genre: Animation
+Director Name: Hayao Miyazaki
+Studio: Studio Ghibli
+Year: 2001
+
+Title: The Dark Knight
+Genre: Action
+Director Name: Christopher Nolan
+Studio: DC Films
+Year: 2008
+
+Title: Parasite
+Genre: Drama
+Director Name: Bong Joon-ho
+Studio: CJ Entertainment
+Year: 2019
+
+Title: Toy Story
+Genre: Animation
+Director Name: John Lasseter
+Studio: Pixar
+Year: 1995
+
+Title: Pulp Fiction
+Genre: Crime
+Director Name: Quentin Tarantino
+Studio: Miramax
+Year: 1994
+
+Title: Interstellar
+Genre: Sci-Fi
+Director Name: Christopher Nolan
+Studio: Paramount
+Year: 2014
+
+Title: Inside Out
+Genre: Animation
+Director Name: Pete Docter
+Director Name: Ronnie del Carmen
+Studio: Disney
+Year: 2015
+
+Title: The Godfather
+Genre: Drama
+Director Name: Francis Ford Coppola
+Studio: Paramount
+Year: 1972
+
+Title: Mad Max: Fury Road
+Genre: Action
+Director Name: George Miller
+Studio: Village Roadshow
+Year: 2015
